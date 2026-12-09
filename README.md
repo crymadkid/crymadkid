@@ -12,6 +12,9 @@
 
 A parser and server written in Go. Reads polytech schedule from XML and serves them as iCal, so timetable can become a calendar subscription.
 
+###  [[ServerUtils]([https://github.com/intersquad/ServerUtils]
+
+A Minecraft Server essential plugin.
 ---
 
 ## Contacts
