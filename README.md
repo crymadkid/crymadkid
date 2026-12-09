@@ -3,7 +3,7 @@
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=go,cpp,swift,docker,postgres,linux,git,docker,&theme=dark" />
+<img src="https://skillicons.dev/icons?i=go,java,cpp,swift,docker,postgres,linux,git,docker,&theme=dark" />
 
 
 ## Projects
